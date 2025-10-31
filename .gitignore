@@ -1,0 +1,173 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.env.prod
+*.pem
+*.key
+secrets/
+vault-token
+
+# Frontend (Node/Tauri)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/.cache/
+frontend/src-tauri/target/
+*.pem
+
+# Build artifacts
+/dist/
+/build/
+*.wasm
+target/
+
+# Rust/Cargo
+Cargo.lock
+target/
+**/*.rs.bk
+*.rlib
+
+# Go
+*.o
+*.a
+*.so
+*.exe
+*.exe~
+*.dll
+*.dylib
+**/.DS_Store
+vendor/
+
+# Elixir
+_build/
+deps/
+.fetch
+erl_crash.dump
+*.ez
+*.beam
+.elixir_ls/
+.credo_env
+dialyzer.plt
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.vim/
+*.sublime-project
+*.sublime-workspace
+.eclipse/
+.classpath
+.project
+.c9/
+*.launch
+.tern-port
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Development
+.env.development
+.env.test
+.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log
+.pm2/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+redis_data/
+
+# Cache
+.cache/
+.next/
+.nuxt/
+dist/
+.cache/
+.parcel-cache
+.nest/
+
+# IDE Metadata
+.history/
+.ionide/
+jsconfig.json.user
+*.code-workspace
+
+# Testing
+coverage/
+.nyc_output/
+__coverage__/
+test-results/
+.jest/
+
+# Misc
+.pre-commit-config.local.yaml
+.direnv/
+direnv.allow
+*.swp
+*.swo
+.vimrc.local
+.tmuxp.json
+
+# Tauri specific
+src-tauri/target/
+frontend/src-tauri/target/
+
+# MinIO/S3
+minio_data/
+
+# NATS
+nats_data/
+
+# ClickHouse
+clickhouse_data/
+
+# Grafana
+grafana_data/
+
+# Generated files
+*.pb.go
+*.pb.gw.go
+openapi.yaml
+
+# Temporary
+tmp/
+temp/
+.tmp/
+
+# OS temporary
+*.tmp
+*.bak
+*.swp
